@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据 · 河岸线</title>
+<meta name="description" content="花园口水文站近三年月度水位曲线，可切换年份，附汛期与非汛期平均值对比。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">河岸线</span>
+      <span class="logo-en">Yellow River Datum</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="station.html">测站</a>
+      <a href="data.html" aria-current="page">数据</a>
+      <a href="bank.html">滩涂</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="wrap page-head">
+    <p class="eyebrow">Data · 数据</p>
+    <h1>一条曲线，三个年份</h1>
+    <p class="sub">单位是米，口径是海拔高程，不是水深。切年份能看到峰顶在几月、峰型是尖还是平；图上那块浅色带是汛期（7—10 月），颜色越靠里说明当年水越高。</p>
+  </section>
+
+  <section class="section wrap">
+    <div class="chart-head">
+      <div>
+        <h2 class="h2" style="font-size:clamp(22px,2.4vw,30px)">花园口 · 月度平均水位</h2>
+        <p class="sub" style="margin-top:12px" id="chartSummary">2025 年 · 最高 89.8 米（8 月），最低 88.2 米（2 月）</p>
+      </div>
+      <div class="seg" role="group" aria-label="切换年份">
+        <button type="button" data-year="2023" aria-pressed="false">2023</button>
+        <button type="button" data-year="2024" aria-pressed="false">2024</button>
+        <button type="button" data-year="2025" aria-pressed="true">2025</button>
+      </div>
+    </div>
+
+    <div class="chart">
+      <svg id="levelChart" viewBox="0 0 880 340" role="img" aria-labelledby="chartTitle">
+        <title id="chartTitle">花园口月度平均水位折线图</title>
+        <defs>
+          <linearGradient id="gradArea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#A9722F" stop-opacity=".22"/>
+            <stop offset="100%" stop-color="#A9722F" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g id="chartGrid"></g>
+        <g id="chartPlot"></g>
+      </svg>
+      <div class="chart-legend">
+        <span><i></i>月度平均水位</span>
+        <span><i class="band"></i>汛期 7—10 月</span>
+      </div>
+      <p class="chart-note" id="chartNote">说明：2025 年数据为课程演示用结构数据，用于验证图表与交互；正式版将替换为黄河水利委员会水文局公布的实测月均值。</p>
+    </div>
+
+    <div class="compare" id="compare">
+      <div class="cmp"><b>88.8 m</b><span>全年平均</span></div>
+      <div class="cmp"><b>89.5 m</b><span>汛期四个月平均</span></div>
+      <div class="cmp"><b>88.5 m</b><span>非汛期八个月平均</span></div>
+    </div>
+
+    <div class="note" style="margin-top:48px">
+      看曲线的三个位置：一是峰顶落在几月，早汛和晚汛差一个月，下游的滩地利用就不一样；二是峰的胖瘦，连续两个月都在高位，说明洪水过程长，退水慢；三是年初那段抬升，往往不是降雨，而是冰凌卡塞造成的。
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">读图</p>
+        <h2 class="h2">三个容易被误读的地方</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>水位不等于水深</h3>
+          <p>图上的 89 米是海拔高程，减去河床高程才是水深。所以 89 米这个数字单看没有意义，要看它比上月高了多少。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>月均值会削掉洪峰</h3>
+          <p>一个月里最高的那两天，在月平均里几乎看不出来。真正判断一场洪水，要看逐日甚至逐时数据，月均值只适合看季节规律。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>凌汛期不按常理</h3>
+          <p>十二月至二月流量最小，水位却可能突然抬升，因为冰凌在弯道卡塞，水被顶起来。这一段在曲线上表现为反常的小鼓包。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>河岸线 · 黄河水位档案</h4>
+        <p>一个关于水位、泥痕和滩涂的观测记录站。数据用于结构演示，影像用于版式演示，正式参赛版将替换为黄委公布的水文数据与团队实拍。</p>
+      </div>
+      <div>
+        <h4>页面</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="station.html">测站</a></li>
+          <li><a href="data.html">数据</a></li>
+          <li><a href="bank.html">滩涂</a></li>
+          <li></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据与影像</h4>
+        <ul>
+          <li>参考：黄河水利委员会水文局公开资料</li>
+          <li>口径：水位为海拔高程，单位米</li>
+          <li>影像：示意素材，非实拍</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 河岸线项目组 · 网页设计课程团队作品</span>
+      <span>站内数据为结构示意，不作为防汛依据</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>

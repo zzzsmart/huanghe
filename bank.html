@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>滩涂 · 河岸线</title>
+<meta name="description" content="同一段黄河河岸的四季影像，按春、夏、秋、冬筛选，可点开看大图。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">河岸线</span>
+      <span class="logo-en">Yellow River Datum</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="station.html">测站</a>
+      <a href="data.html">数据</a>
+      <a href="bank.html" aria-current="page">滩涂</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="wrap page-head">
+    <p class="eyebrow">Bank · 滩涂</p>
+    <h1>同一块滩地，四张不同的脸</h1>
+    <p class="sub">八个点位，按季节筛选。图注只写拍摄当时看到的：几点、什么天气、水到哪儿、岸上有什么。点开可以看大图，按 Esc 关闭。</p>
+  </section>
+
+  <section class="section wrap">
+    <div class="filter" role="group" aria-label="按季节筛选">
+      <button type="button" data-season="all" aria-pressed="true">全部 8</button>
+      <button type="button" data-season="spring" aria-pressed="false">春 2</button>
+      <button type="button" data-season="summer" aria-pressed="false">夏 2</button>
+      <button type="button" data-season="autumn" aria-pressed="false">秋 2</button>
+      <button type="button" data-season="winter" aria-pressed="false">冬 2</button>
+    </div>
+
+    <div class="wall" id="wall">
+      <figure data-season="summer" data-full="assets/water-flood.jpg">
+        <div class="wall-media">
+          <img src="assets/water-flood.jpg" alt="汛期黄河主河槽满槽，水面浑浊泛黄" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>主槽满槽</b>8 月 · 阴，水面漫到第二级堤坡</span>
+          <span class="season-tag">夏</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="spring" data-full="assets/water-dry.jpg">
+        <div class="wall-media">
+          <img src="assets/water-dry.jpg" alt="枯水期龟裂的滩地泥块" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>干裂的滩地</b>4 月 · 晴，最宽的裂缝能塞进两根手指</span>
+          <span class="season-tag">春</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="autumn" data-full="assets/water-gauge.jpg">
+        <div class="wall-media">
+          <img src="assets/water-gauge.jpg" alt="混凝土水尺桩上的刻度与泥痕" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>水尺</b>10 月 · 退水后，泥痕停在刻度上方两格</span>
+          <span class="season-tag">秋</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="winter" data-full="assets/water-dike.jpg">
+        <div class="wall-media">
+          <img src="assets/water-dike.jpg" alt="冬季堤顶道路与落叶的防护林" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>堤顶的杨树</b>1 月 · 晴冷，林带已经落完叶</span>
+          <span class="season-tag">冬</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="autumn" data-full="assets/water-reeds.jpg">
+        <div class="wall-media">
+          <img src="assets/water-reeds.jpg" alt="秋日黄河岸边的芦苇与远处沙洲" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>芦苇</b>10 月 · 有风，芦花被压向水面一侧</span>
+          <span class="season-tag">秋</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="spring" data-full="assets/water-ferry.jpg">
+        <div class="wall-media">
+          <img src="assets/water-ferry.jpg" alt="搁浅在泥滩上的旧铁皮渡船" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>渡船</b>3 月 · 船搁在泥上，跳板搭到硬地</span>
+          <span class="season-tag">春</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="winter" data-full="assets/water-ice.jpg">
+        <div class="wall-media">
+          <img src="assets/water-ice.jpg" alt="冬春季节河面漂浮的薄冰与晨雾" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>凌汛</b>1 月 · 晨雾，浮冰厚约三指</span>
+          <span class="season-tag">冬</span>
+        </figcaption>
+      </figure>
+
+      <figure data-season="summer" data-full="assets/water-cliff.jpg">
+        <div class="wall-media">
+          <img src="assets/water-cliff.jpg" alt="被水流冲刷出凹槽的黄河土崖剖面" width="1600" height="1200">
+        </div>
+        <figcaption>
+          <span><b>土崖</b>7 月 · 涨水之后，崖脚被掏出凹槽</span>
+          <span class="season-tag">夏</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="chart-note" style="margin-top:44px">
+      八个点位分布在花园口至马渡之间约十二公里的河岸上。同一个位置重复拍摄，才能比出差别；换一个角度，季节就看不出来了。
+    </p>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">季节笔记</p>
+        <h2 class="h2">四季各自记什么</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">春 · 3—5 月</span>
+          <h3>记裂缝和搁浅的船</h3>
+          <p>水位最低，滩地大面积露出。记泥裂的宽度、船搁浅的位置，这些是判断枯水程度的直观参照。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">夏 · 6—8 月</span>
+          <h3>记水线和冲刷</h3>
+          <p>涨水期。记水面到了第几级堤坡，退水后看土崖下被掏出多深的凹槽，这是水动力最直接的证据。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">秋 · 9—11 月</span>
+          <h3>记泥痕和芦花</h3>
+          <p>退水期最值得拍。泥痕留在墙上和桩上，能读出刚才的水位；芦花的方向还能看出当天风向。</p>
+        </div>
+      </div>
+      <div class="steps" style="margin-top:36px;grid-template-columns:repeat(3,1fr)">
+        <div class="step" style="grid-column:1 / -1">
+          <span class="step-num">冬 · 12—2 月</span>
+          <h3>记冰</h3>
+          <p>凌汛期要记浮冰的厚度、密度和卡塞位置。这一段水位与流量的关系会反过来：流量最小的时候，水位反而可能最高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="影像大图">
+  <button class="lightbox-close" type="button" aria-label="关闭">✕</button>
+  <div>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-cap" id="lightboxCap"></p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>河岸线 · 黄河水位档案</h4>
+        <p>一个关于水位、泥痕和滩涂的观测记录站。数据用于结构演示，影像用于版式演示，正式参赛版将替换为黄委公布的水文数据与团队实拍。</p>
+      </div>
+      <div>
+        <h4>页面</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="station.html">测站</a></li>
+          <li><a href="data.html">数据</a></li>
+          <li><a href="bank.html">滩涂</a></li>
+          <li></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据与影像</h4>
+        <ul>
+          <li>参考：黄河水利委员会水文局公开资料</li>
+          <li>口径：水位为海拔高程，单位米</li>
+          <li>影像：示意素材，非实拍</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 河岸线项目组 · 网页设计课程团队作品</span>
+      <span>站内数据为结构示意，不作为防汛依据</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
